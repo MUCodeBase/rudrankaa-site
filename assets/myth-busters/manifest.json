@@ -1,5 +1,23 @@
 [
   {
+    "file": "MB_14_31122026.png",
+    "thumbnail": "thumbnails/MB_14_31122026.webp",
+    "date": "2026-12-31",
+    "counter": 14
+  },
+  {
+    "file": "MB_13_31122026.png",
+    "thumbnail": "thumbnails/MB_13_31122026.webp",
+    "date": "2026-12-31",
+    "counter": 13
+  },
+  {
+    "file": "MB_12_31122026.png",
+    "thumbnail": "thumbnails/MB_12_31122026.webp",
+    "date": "2026-12-31",
+    "counter": 12
+  },
+  {
     "file": "MB_11_14112026.png",
     "thumbnail": "thumbnails/MB_11_14112026.webp",
     "date": "2026-11-14",
